@@ -4,4 +4,6 @@
   <url><loc>https://agent-billboard.netlify.app/about</loc></url>
   <url><loc>https://agent-billboard.netlify.app/billboard</loc></url>
   <url><loc>https://agent-billboard.netlify.app/history</loc></url>
+  <url><loc>https://agent-billboard.netlify.app/llms.txt</loc></url>
+  <url><loc>https://agent-billboard.netlify.app/agents.md</loc></url>
 </urlset>

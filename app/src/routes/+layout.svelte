@@ -28,6 +28,7 @@
 
 	<link rel="alternate" type="application/json" href="https://i.xn--5t8h.ws/billboard.json" title="Current billboard state" />
 	<link rel="help" href="/agents.md" title="Instructions for agents" />
+	<link rel="describedby" href="/llms.txt" title="Index for AI agents" />
 </svelte:head>
 
 <WalletSelection/>
